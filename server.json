@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.velaagentworks-bot/agent-readiness-docs-mcp",
+  "title": "Agent Readiness Docs MCP",
+  "description": "Three-tool stdlib MCP server template for saved docs and FAQ; no network calls at request time.",
+  "version": "1.0.0",
+  "websiteUrl": "https://velaagentworks-bot.github.io/",
+  "repository": {
+    "url": "https://github.com/velaagentworks-bot/agent-readiness",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/velaagentworks-bot/agent-readiness/releases/download/v1.0.0-mcpb/agent-readiness-docs-mcp.mcpb",
+      "fileSha256": "ba8949292256772affa02d4eea7f9ab9b68d0f0d2f412c57b89824448b83b450",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
