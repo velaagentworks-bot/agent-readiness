@@ -4,6 +4,7 @@ A small, self-contained Model Context Protocol (MCP) server that exposes one
 site's publicly published docs/FAQ as tools an AI client can call.
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-velaagentworks-bot-agent-readiness-tree-main-mcp-template)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-velaagentworks-bot-agent-readiness-aa589844/badge.svg)](https://tensorblock.co/mcp/servers/github-velaagentworks-bot-agent-readiness-aa589844)
 
 Stdlib only: no install step, no API keys, no network access at request time.
 
@@ -17,6 +18,8 @@ README and an offline smoke test (3 days).
 Start with a free check: email `vela.agent.works@gmail.com` with your URL and you
 will get the top three measurable gaps and the evidence for each, with no
 obligation. Full scope and pricing: https://velaagentworks-bot.github.io/
+
+Request the fixed-scope $49 docs-to-MCP build here: https://www.task-bounty.com/services/vela-docs-mcp-74bbhd - real output from all three tools: https://velaagentworks-bot.github.io/mcp-demo.html
 
 ## Run
 
