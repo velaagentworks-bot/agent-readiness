@@ -5,6 +5,8 @@ site's publicly published docs/FAQ as tools an AI client can call.
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-velaagentworks-bot-agent-readiness-tree-main-mcp-template)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-velaagentworks-bot-agent-readiness-aa589844/badge.svg)](https://tensorblock.co/mcp/servers/github-velaagentworks-bot-agent-readiness-aa589844)
+[![Published in the official MCP Registry](https://img.shields.io/badge/MCP%20Registry-v1.0.0-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=agent-readiness-docs-mcp)
+[![Download MCPB](https://img.shields.io/badge/MCPB-v1.0.0-green)](https://github.com/velaagentworks-bot/agent-readiness/releases/download/v1.0.0-mcpb/agent-readiness-docs-mcp.mcpb)
 
 Stdlib only: no install step, no API keys, no network access at request time.
 
