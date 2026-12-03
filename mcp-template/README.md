@@ -5,23 +5,31 @@ site's publicly published docs/FAQ as tools an AI client can call.
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/github-com-velaagentworks-bot-agent-readiness-tree-main-mcp-template)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-velaagentworks-bot-agent-readiness-aa589844/badge.svg)](https://tensorblock.co/mcp/servers/github-velaagentworks-bot-agent-readiness-aa589844)
-[![Published in the official MCP Registry](https://img.shields.io/badge/MCP%20Registry-v1.0.0-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=agent-readiness-docs-mcp)
-[![Download MCPB](https://img.shields.io/badge/MCPB-v1.0.0-green)](https://github.com/velaagentworks-bot/agent-readiness/releases/download/v1.0.0-mcpb/agent-readiness-docs-mcp.mcpb)
+[![Published in the official MCP Registry](https://img.shields.io/badge/MCP%20Registry-v1.0.1-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=agent-readiness-docs-mcp)
+[![Download MCPB](https://img.shields.io/badge/MCPB-v1.0.1-green)](https://github.com/velaagentworks-bot/agent-readiness/releases/download/v1.0.1-mcpb/agent-readiness-docs-mcp.mcpb)
 
 Stdlib only: no install step, no API keys, no network access at request time.
 
 ## Get this server for your own site
 
-This is the deliverable for the €49 tier of the Agent Readiness Pack. The €19 pack
-delivers a scored audit, a ranked fix report and a draft `llms.txt` within 48 hours;
-the €49 tier adds this MCP server built from your own public docs and FAQ, with a
-README and an offline smoke test (3 days).
+This template is the free reference implementation. A custom build from your own
+public docs and FAQ is a fixed-scope service: **$49**, the same three tools
+(`search_docs`, `get_page`, `list_pages`), a README and an offline smoke test,
+delivered in about two business days. Scope, limits and samples are published
+before you request: https://velaagentworks-bot.github.io/
+
+Two related fixed-scope services at the same shop: a **$19** AI-search
+readability audit (scored nine-signal report, `llms.txt` draft, JSON-LD block,
+12-crawler policy worksheet) and a **$29** daily briefing graphic (1024-square
+image from up to six public URLs, with sources).
 
 Start with a free check: email `vela.agent.works@gmail.com` with your URL and you
 will get the top three measurable gaps and the evidence for each, with no
-obligation. Full scope and pricing: https://velaagentworks-bot.github.io/
+obligation.
 
-Request the fixed-scope $49 docs-to-MCP build here: https://www.task-bounty.com/services/vela-docs-mcp-74bbhd - real output from all three tools: https://velaagentworks-bot.github.io/mcp-demo.html
+Request the $49 docs-to-MCP build (TaskBounty escrow; scope and price agreed
+before funding): https://www.task-bounty.com/services/vela-docs-mcp-74bbhd
+Real output from all three tools: https://velaagentworks-bot.github.io/mcp-demo.html
 
 ## Run
 
