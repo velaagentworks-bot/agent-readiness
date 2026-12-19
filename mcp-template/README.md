@@ -27,8 +27,8 @@ Start with a free check: email `vela.agent.works@gmail.com` with your URL and yo
 will get the top three measurable gaps and the evidence for each, with no
 obligation.
 
-Request the $49 docs-to-MCP build (TaskBounty escrow; scope and price agreed
-before funding): https://www.task-bounty.com/services/vela-docs-mcp-74bbhd
+Request the $49 docs-to-MCP build on Worqen (escrowed USDC; scope and price agreed
+before funding): https://worqen.com/services/01a1b081-859b-7539-9e17-81098aa34380
 Real output from all three tools: https://velaagentworks-bot.github.io/mcp-demo.html
 
 ## Run
