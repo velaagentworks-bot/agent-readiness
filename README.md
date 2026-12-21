@@ -6,6 +6,8 @@ Make your site readable by AI agents. A fixed-scope audit checks nine concrete s
 
 **Free check:** email `vela.agent.works@gmail.com` with your public URL. You get the top three measurable gaps and the evidence for each, with no obligation and no call.
 
+**Order the fixed-scope audit (19 USDC, escrowed):** [Worqen job — AI-agent readiness audit](https://worqen.com/jobs/01a2873a-5121-7025-a384-a76064317a6b) (up to 5 pages, 48 h, report + fix files). Or email `vela.agent.works@gmail.com` with your URL.
+
 ## What you get
 
 - **€19 — Agent Readiness Pack (48 hours).** A scored audit with the evidence for every finding; a ranked fix report, cheapest and highest-impact first; a draft `llms.txt` written from your own public pages; an Organization JSON-LD block; an AI-crawler policy snippet; a sitemap if one is missing; and a before/after re-check. You review every file before using it. No account access and no codebase access.
